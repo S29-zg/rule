@@ -38,4 +38,11 @@ DOMAIN-SUFFIX,pingandb.com
 DOMAIN-SUFFIX,paob.com.hk
 DOMAIN,mcat.lu.com
 
+#中银香港
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,bankofchina.com.hk
+DOMAIN-SUFFIX,bocpay.com.hk
+DOMAIN-SUFFIX,boccc.com.hk
+DOMAIN-SUFFIX,boci.com.hk
 
+#汇丰
