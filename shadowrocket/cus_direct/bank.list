@@ -1,1 +1,12 @@
 #众安
+DOMAIN-SUFFIX,zabank.com
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN,app-measurement.com
+
+# Wise
+DOMAIN,api.mixpanel.com
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
