@@ -27,4 +27,15 @@ DOMAIN-SUFFIX,hangsenginvestment.com
 DOMAIN-SUFFIX,hsi.com.hk
 
 #八达通
+DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,octopus-cards.com
+DOMAIN-SUFFIX,octopuscards.com
+DOMAIN-SUFFIX,online-octopus.com
+DOMAIN-SUFFIX,octopushk.link
+
+#平安数字银行
+DOMAIN-SUFFIX,pingandb.com
+DOMAIN-SUFFIX,paob.com.hk
+DOMAIN,mcat.lu.com
+
 
