@@ -7,6 +7,16 @@ DOMAIN-SUFFIX,zajourney.com
 DOMAIN,app-measurement.com
 
 # Wise
-DOMAIN,api.mixpanel.com
-DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,wise.com.au
+DOMAIN-SUFFIX,wise.com.ca
+DOMAIN-SUFFIX,wise.com.eu
+DOMAIN-SUFFIX,wise.com.hk
+DOMAIN-SUFFIX,wise.com.jp
+DOMAIN-SUFFIX,wise.com.sg
+DOMAIN-SUFFIX,wise.com.tw
+DOMAIN-SUFFIX,wise.com.uk
+DOMAIN-SUFFIX,wiseapi.com
+
+#恒生银行
